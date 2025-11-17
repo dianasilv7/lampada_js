@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lâmpada — On / Off</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Lâmpada</h1>
+
+    <div class="lamp-wrapper" aria-live="polite">
+      <!-- Começa com a lâmpada desligada (lamp_off.jpg) -->
+      <img id="lampImage" src="img/bulb-off.png" alt="Lâmpada desligada" />
+    </div>
+
+    <button id="toggleBtn" class="btn" aria-pressed="false" aria-label="Ligar lâmpada">
+      Ligar
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
